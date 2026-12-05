@@ -14,6 +14,13 @@ an explanation for every ranking. It is decision support: it never moves real wo
 
 ![Overview](results/figures/fig_overview.png)
 
+## Portfolio highlights
+
+- Forecasting: 8.7% lower five-minute MAE than persistence using Random Forest.
+- Placement: 14% less time above the thermal limit at 1.5× load in a calibrated simulator, not a production deployment.
+- Reproducibility: public telemetry, documented evaluation, tests and an operator console.
+- [Original collaborative repository](https://github.com/Shivamk0805/thermalview) · [Project figures](results/figures) · [Documentation](docs)
+
 ## Results
 
 All numbers come from 21 days of one-minute telemetry from **40 nodes of the CINECA Marconi100
@@ -61,7 +68,7 @@ included), Prometheus metrics and a Grafana dashboard.
 ## Run it
 
 ```bash
-git clone https://github.com/Shivamk0805/thermalview.git
+git clone https://github.com/malharkhandekar/thermalview.git
 cd thermalview
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
